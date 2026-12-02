@@ -64,7 +64,7 @@ export default function Contact() {
               <Phone className="text-blue-400" />
               <div>
                 <div className="text-sm text-slate-400">Phone</div>
-                <div className="font-medium">+44 07784550198</div>
+                <div className="font-medium">+44 7441 394828</div>
               </div>
             </div>
 
