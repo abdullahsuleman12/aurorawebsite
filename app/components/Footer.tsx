@@ -45,8 +45,8 @@ export default function Footer() {
 
           <div className="text-sm text-slate-400">
             <p className="font-semibold text-white mb-2">Contact</p>
-            <p>support@aurorafreight.com</p>
-            <p>+44 07784550198</p>
+            <p>support@auroraartscm.com</p>
+            <p>+44 7441 394828</p>
           </div>
 
         </div>
