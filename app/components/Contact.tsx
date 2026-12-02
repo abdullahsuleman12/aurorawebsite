@@ -56,7 +56,7 @@ export default function Contact() {
               <Mail className="text-blue-400" />
               <div>
                 <div className="text-sm text-slate-400">Email</div>
-                <div className="font-medium">support@aurorafreight.com</div>
+                <div className="font-medium">support@auroraartscm.com</div>
               </div>
             </div>
 
